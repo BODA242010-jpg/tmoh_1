@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>مجموعات المدرسين | طموح</title>
+  <link rel="stylesheet" href="teacher-groups.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">ط</span><span>طموح <small>مساحة المدرسين والطلاب</small></span></a>
+    <span class="demo-tag">نسخة تجريبية محلية</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">TEACHER & STUDENT HUB</p>
+        <h1>كل مجموعة… فصل جديد من النجاح</h1>
+        <p class="intro-copy">أنشئ مجموعة لطلابك أو انضم إلى مجموعة باستخدام كود المدرس.</p>
+      </div>
+      <div class="intro-icon" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="mode-switch" aria-label="اختيار نوع الحساب">
+      <button class="mode-btn active" data-mode="teacher" type="button">لوحة المدرس</button>
+      <button class="mode-btn" data-mode="student" type="button">انضمام طالب</button>
+    </section>
+
+    <section id="teacherPanel" class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">TEACHER SPACE</p><h2>إدارة مجموعاتك</h2></div>
+        <span class="count-pill" id="groupCount">0 مجموعة</span>
+      </div>
+
+      <form id="createGroupForm" class="create-form">
+        <label for="teacherName">اسم المدرس</label>
+        <input id="teacherName" name="teacherName" maxlength="60" placeholder="مثال: مستر أحمد" required>
+        <label for="groupName">اسم المجموعة</label>
+        <div class="inline-form">
+          <input id="groupName" name="groupName" maxlength="70" placeholder="مثال: تانية ثانوي - رياضيات" required>
+          <button class="primary-btn" type="submit">＋ إنشاء مجموعة</button>
+        </div>
+        <p class="hint">سيتم إنشاء كود تجريبي للمجموعة على هذا الجهاز.</p>
+      </form>
+
+      <div id="groupsList" class="groups-list"></div>
+      <div id="teacherEmpty" class="empty-state"><span>▤</span><strong>لسه مفيش مجموعات</strong><p>اكتب اسم المدرس والمجموعة لإنشاء أول فصل.</p></div>
+    </section>
+
+    <section id="studentPanel" class="panel hidden">
+      <div class="section-heading">
+        <div><p class="eyebrow">STUDENT SPACE</p><h2>انضم إلى مجموعة</h2></div>
+        <span class="count-pill">بكود المدرس</span>
+      </div>
+      <form id="joinGroupForm" class="join-card">
+        <div class="join-symbol">⌁</div>
+        <label for="studentName">اسم الطالب</label>
+        <input id="studentName" maxlength="60" placeholder="اكتب اسمك" required>
+        <label for="joinCode">كود المجموعة</label>
+        <input id="joinCode" class="code-input" maxlength="8" placeholder="مثال: AB12CD" autocomplete="off" required>
+        <button class="primary-btn full-btn" type="submit">انضمام للمجموعة</button>
+        <p id="joinMessage" class="form-message" role="status"></p>
+      </form>
+      <div class="section-heading student-groups-heading"><div><p class="eyebrow">MY CLASSES</p><h2>مجموعاتي</h2></div></div>
+      <div id="studentGroups" class="groups-list"></div>
+      <div id="studentEmpty" class="empty-state"><span>⌂</span><strong>لم تنضم لأي مجموعة بعد</strong><p>اطلب كود الانضمام من المدرس.</p></div>
+    </section>
+
+    <section class="notice">
+      <span>ⓘ</span>
+      <p><strong>ملاحظة مهمة:</strong> هذه نسخة واجهة تجريبية تحفظ البيانات في متصفحك فقط. الأكواد والعضويات ليست مشتركة بين الأجهزة، ولا تستخدمها لبيانات طلاب حقيقية قبل ربط قاعدة البيانات وتفعيل صلاحيات آمنة.</p>
+    </section>
+    <footer>طموح © <span id="year"></span> — خطوة صغيرة نحو تجربة تعليمية أفضل</footer>
+  </main>
+  <script src="teacher-groups.js"></script>
+</body>
+</html>
