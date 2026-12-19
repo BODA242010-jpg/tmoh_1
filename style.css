@@ -73,3 +73,32 @@ body.dark .reward-hero{background:linear-gradient(135deg,#202d52,#30294d 55%,#17
 .reward-source-note{background:var(--pale);border-radius:12px;padding:10px 14px;font-size:13px;line-height:1.8}
 .reward-loading{border:1px dashed var(--violet);border-radius:14px;padding:22px;text-align:center;font-weight:700}
 .reward-choose button:disabled{opacity:.45;cursor:wait}
+
+/* ---------- Teacher groups: integrated Tmoh section ---------- */
+.tg-page{display:grid;gap:18px;margin:18px 0 30px}
+.tg-switch{display:flex;flex-wrap:wrap;gap:10px;padding:8px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow)}
+.tg-switch button{flex:1;min-width:145px;padding:12px 16px;border-radius:12px;font-weight:800}
+.tg-switch button.active{background:linear-gradient(120deg,#5365d8,#7887f1);color:#fff;box-shadow:0 7px 20px #5365d833}
+.tg-panel{padding:clamp(16px,3vw,26px);border:1px solid var(--line);border-radius:20px;background:var(--card);box-shadow:var(--shadow)}
+.tg-panel h2{font-size:clamp(18px,2.5vw,23px);margin:0 0 16px}
+.tg-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:end;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--pale)}
+.tg-form label{display:block;min-width:0;font-size:13px;font-weight:800;color:var(--text)}
+.tg-form input{margin-top:7px;min-width:0}
+.tg-form button{min-height:47px;grid-column:1/-1}
+.tg-subtitle{margin:24px 0 12px!important}
+.tg-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.tg-card{min-width:0;padding:17px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:0 7px 22px #293d6810}
+.tg-card h3{margin:0 0 5px;font-size:18px;overflow-wrap:anywhere}
+.tg-card p{margin:4px 0;color:var(--muted);font-size:13px;line-height:1.8}
+.tg-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.tg-code{flex:none;display:inline-flex;align-items:center;justify-content:center;padding:8px 11px;border-radius:11px;background:#e9f0ff;color:#334cae;font-size:18px;letter-spacing:2px;direction:ltr}
+.tg-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tg-actions button{font-size:12px;padding:9px 12px}
+.tg-members{padding-top:11px;border-top:1px solid var(--line);font-size:13px;line-height:1.9;color:var(--muted);overflow-wrap:anywhere}
+.tg-empty{padding:24px 16px;border:1px dashed var(--line);border-radius:15px;color:var(--muted);text-align:center;line-height:1.9}
+.tg-warning{padding:14px 16px;border:1px solid #d9c58a;border-radius:14px;background:#fff8df;color:#72571a;font-size:13px;line-height:1.9}
+body.dark .tg-panel,body.dark .tg-card,body.dark .tg-switch{background:var(--card)}
+body.dark .tg-form{background:var(--pale)}
+body.dark .tg-warning{background:#302a19;border-color:#66552b;color:#f1d99a}
+body.dark .tg-code{background:#1b2e50;color:#cbd8ff}
+@media(max-width:640px){.tg-form{grid-template-columns:1fr}.tg-form button{grid-column:auto}.tg-card-top{flex-direction:column}.tg-code{align-self:flex-start}.tg-switch button{min-width:100%}}
