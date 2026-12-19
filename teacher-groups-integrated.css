@@ -1,0 +1,20 @@
+/* Integrated teacher groups - scoped to its own route */
+.tg-page{margin:16px 0 28px;color:var(--text,#eef4ff)}
+.tg-page .tg-switch{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+.tg-page .tg-switch button.active{background:#285c9e;color:#fff;border-color:#5795e8}
+.tg-page .tg-panel{background:var(--card,#101f35);border:1px solid var(--line,#293e5c);border-radius:18px;padding:20px}
+.tg-page h2{font-size:20px;margin:0 0 15px}.tg-page .tg-subtitle{margin-top:24px}
+.tg-page .tg-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding:16px;background:#12243b;border:1px solid #294361;border-radius:14px}
+.tg-page .tg-form label{display:grid;gap:7px;color:#c6d6e9;font-size:13px}
+.tg-page .tg-form input{width:100%;min-width:0;padding:11px;border-radius:10px;border:1px solid #38516f;background:#09182b;color:#fff;box-sizing:border-box}
+.tg-page .tg-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.tg-page .tg-card{background:#101e32;border:1px solid #2a405e;border-radius:14px;padding:15px;min-width:0}
+.tg-page .tg-card h3{margin:0 0 6px;font-size:16px}.tg-page .tg-card p{margin:0 0 12px;color:#aabbd0;font-size:12px}
+.tg-page .tg-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.tg-page .tg-code{direction:ltr;letter-spacing:2px;color:#8ce3dc;font-size:19px}
+.tg-page .tg-actions{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+.tg-page .tg-actions button{font-size:12px;padding:7px 10px}
+.tg-page .tg-members{border-top:1px solid #304762;padding-top:9px;color:#aabbd0;font-size:12px;line-height:1.8}
+.tg-page .tg-empty{padding:22px;text-align:center;color:#aabbd0;background:#101e32;border:1px dashed #38516f;border-radius:14px}
+.tg-page .tg-warning{margin-top:14px;padding:13px 15px;border-radius:12px;background:#302a1b;border:1px solid #78643a66;color:#e7d5a7;font-size:12px;line-height:1.9}
+@media(max-width:600px){.tg-page .tg-panel{padding:14px}.tg-page .tg-card-top{flex-direction:column}.tg-page .tg-form{grid-template-columns:1fr}}
